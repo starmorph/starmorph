@@ -7,15 +7,14 @@
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Claude](https://img.shields.io/badge/-Claude-000000?style=flat-square&logo=anthropic&logoColor=white)
-![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Stripe](https://img.shields.io/badge/-Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 
 > Full-stack TypeScript engineer shipping AI-powered products. I build tools for developers and create content about my agentic engineering explorations.
 
 ## Projects
+- 🧜 **[Mermaid Editor](https://mermaideditor.io)** — Visual Mermaid Diagram Editor, 50,000+ monthly users
 - ⭐ **[Starmorph](https://starmorph.com)** — Dev studio
 - 📝 **[Starblog](https://blog.starmorph.com)** — Developer Blog
-- 🧜 **[Mermaid Editor](https://mermaideditor.io)** — Visual Mermaid Diagram Editor
 - 🌐 **[dylanboudro.com](https://dylanboudro.com)** — Personal site
 
 ## Open Source Contributions

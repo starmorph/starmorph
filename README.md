@@ -37,11 +37,11 @@
 ## Latest Blog Posts
 
 <!-- BEGIN BLOG-CARDS -->
+- 📝 [AGI in 2027 or an AI Bubble? Codex Weighs the Evidence](https://blog.starmorph.com/blog/agi-2027-ai-bubble-codex-opinion)
 - 📝 [Jev and AI Decision Models: A Practical Getting Started Guide](https://blog.starmorph.com/blog/jev-decision-models-guide)
 - 📝 [Mermaid Timeline Examples: Copy-Paste Templates, Syntax & Fixes](https://blog.starmorph.com/blog/mermaid-timeline-examples)
 - 📝 [Best GPUs for Local LLMs in 2026: VRAM & Value Guide](https://blog.starmorph.com/blog/best-gpu-for-local-llms)
 - 📝 [AEO and GEO: The Complete Guide to Getting Traffic from AI Search in 2026](https://blog.starmorph.com/blog/aeo-geo-optimization-guide)
-- 📝 [RAG Techniques Compared: A Practical Guide to Retrieval Augmented Generation in 2026](https://blog.starmorph.com/blog/rag-techniques-compared-best-practices-guide)
 <!-- END BLOG-CARDS -->
 
 ## Connect
